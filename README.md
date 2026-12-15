@@ -1,5 +1,9 @@
 # gradient-spin
 
+[![npm version](https://img.shields.io/npm/v/gradient-spin)](https://www.npmjs.com/package/gradient-spin)
+[![npm downloads](https://img.shields.io/npm/dm/gradient-spin)](https://www.npmjs.com/package/gradient-spin)
+[![license](https://img.shields.io/github/license/BIAsia/gradient-spin?color=blue)](LICENSE)
+
 A zero-dependency React matrix loading spinner — a grid of cells swept by a
 gradient wavefront. The cousin of a progress bar's shimmer: cells light up in
 **arrow / diagonal / snake / ripple** patterns, colored by a multi-stop
